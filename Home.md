@@ -1,9 +1,31 @@
-* // checking primitives
+## Development Environment Setup (OS X)
+* Install [Sublime Text 2](http://www.sublimetext.com/)
+* Install Sublime package [sublime-jsdocs](https://github.com/spadgos/sublime-jsdocs) 
+* Install Sublime package [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter) 
+* Install the Indesign Build Script in Sublime Text. Copy the folder `Basiljs` (`bundle/extras/Sublime Text/Basiljs`) to your Sublime Text 2 `Packages` directory e.g. OS X: `~/Library/Application Support/Sublime Text 2/Packages/Basiljs`
+* In Sublime go to Project -> Open Project... and select basil.sublime-project
+
+## Coding Conventions and Rules
+basil.js uses "[Code Conventions for the JavaScript Programming Language](http://javascript.crockford.com/code.html)" by [Douglas Crockford](http://crockford.com/) with these modifications:
+* The unit of indentation is two spaces
+
+Furthermore these structures turned out to be best practice in the basil.js source file:
+
+###checking primitives
 * typeof var === 'undefined'
 * typeof var === 'number'
 * typeof var === 'string'
-* typeof var === 'bool' (is it bool?)
-* // for complex objects
+* typeof var === 'boolean'
+
+###for complex objects
 * var instanceof PageItem
 * var instanceof TextFrame
 * var instanceof Function
+
+##API Documentation
+basil.js uses [YUIDoc](http://yui.github.com/yuidoc/) to document public API functionality.
+Installation and usage:
+* Download and install [Node.js](http://nodejs.org/#download)
+* Open up a terminal window and run "npm -g install yuidocjs"
+* To generate the documetation in doc/api open up a terminal window and simply run "yuidoc ." in the basil.js project directory
+    
