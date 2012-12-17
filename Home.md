@@ -1,3 +1,5 @@
+This is the internal dev corner of basil.js, probably not really interesting. For tutorials, examples and documentation go to the official website: [http://basiljs.ch](http://basiljs.ch)
+
 ## Development Environment Setup (OS X)
 * Install [Sublime Text 2](http://www.sublimetext.com/)
 * Install Sublime package [sublime-jsdocs](https://github.com/spadgos/sublime-jsdocs) 
