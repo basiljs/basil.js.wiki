@@ -34,16 +34,12 @@ Installation and usage:
 ##Utf-8 Bom Commits Issues
 don't create new files in extendscript! for some reason extendscript adds (sometimes) an utf-8 bom flag to files, which causes problems in github. if you have such a file you can "repair" it with the following terminal commands:
 `vim file.jsx`
-
 `:set nobomb`
-
 `:wq`
 
 ##Git Snippets
 ###how to create a tag
 commit your changes, get the commit id e.g. 5e7ddab4f8, then add the tag with the following commands:
 `git tag -a "0.18_private_beta" 5e7ddab4f8`
-
 `git log --oneline --decorate --graph`
-
 `git push --tags`
