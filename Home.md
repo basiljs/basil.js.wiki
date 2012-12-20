@@ -32,8 +32,7 @@ Installation and usage:
 * To generate the documetation in doc/api open up a terminal window and simply run "yuidoc ." in the basil.js project directory
 
 ##utf-8 bom commits
-don't create new files in extendscript! for some reason extendscript adds (sometimes) an utf-8 bom flag to files, which causes problems in github. if you have such a file you can "repair" it with the following terminal command:
-`vim file.jsx 
-:set nobomb 
-:wq` 
- 
+don't create new files in extendscript! for some reason extendscript adds (sometimes) an utf-8 bom flag to files, which causes problems in github. if you have such a file you can "repair" it with the following terminal commands:
+`vim file.jsx`
+`:set nobomb`
+`:wq`
