@@ -40,6 +40,6 @@ don't create new files in extendscript! for some reason extendscript adds (somet
 ##Git Snippets
 ###how to create a tag
 commit your changes, get the commit id e.g. 5e7ddab4f8, then add the tag with the following commands:
-`git tag -a "0.18_private_beta" 5e7ddab4f8`
-`git log --oneline --decorate --graph`
-`git push --tags`
+1. create the tag `git tag -a "0.21_private_beta_end_of_world" -m "private beta release" 76497cd600`
+2. check the tag `git log --oneline --decorate --graph`
+3. commit the tag to the repo `git push --tags`
