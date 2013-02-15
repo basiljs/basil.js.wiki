@@ -43,3 +43,11 @@ commit your changes, get the commit id e.g. 5e7ddab4f8, then add the tag with th
 * create the tag `git tag -a "0.21_private_beta_end_of_world" -m "private beta release" 76497cd600` 
 * check the tag `git log --oneline --decorate --graph` 
 * commit the tag to the repo `git push --tags` 
+
+###Hard reset to origin/master
+[if working directory not clean: git stash]
+git fetch --all
+git reset --hard origin/master
+[if stashed: git stash pop] (to reinsert last working state)
+
+
