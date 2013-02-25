@@ -24,6 +24,8 @@ Furthermore these structures turned out to be best practice in the basil.js sour
 * var instanceof TextFrame
 * var instanceof Function
 
+or even better use our type util functions: isString(), isNumber(), isText() etc.
+
 ##API Documentation
 basil.js uses [YUIDoc](http://yui.github.com/yuidoc/) to document public API functionality.
 Installation and usage:
@@ -49,5 +51,4 @@ commit your changes, get the commit id e.g. 5e7ddab4f8, then add the tag with th
 * `git fetch --all`
 * `git reset --hard origin/master`
 * if stashed: `git stash pop` (to reinsert last working state)
-
 
