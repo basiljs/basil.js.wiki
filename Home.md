@@ -79,7 +79,7 @@ This will give you an interactive prompt to only commit the changes you really n
 
     git commit -m "your message"
 
-If you have something that you don't want to be added and you want your copy of Basil. Run this command after your commit:  
+If you have something that you don't want to be added and you want your copy of Basil.js clean. Run this command after your commit:  
 
     git checkout -- .
 
