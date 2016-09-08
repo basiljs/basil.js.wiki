@@ -1,6 +1,23 @@
 This is the internal dev corner of basil.js, probably not really interesting. For tutorials, examples and documentation go to the official website: [http://basiljs.ch](http://basiljs.ch)
 
-## Development Environment Setup (OS X)
+## Development Environment Setup (OS X)  
+
+* install Node.js (4.5 or higher) using one of these methods 
+* * [Homebrew](http://brew.sh/) or [creationix/nvm: Node Version Manager](https://github.com/creationix/nvm) or from download [Node.js](https://nodejs.org/en/) _(Download is not recommended. The changes in Node.js are so fast it makes sense to use some kind of package/version manager)_
+* Fork the GitHub repository to your account
+* clone your repo `git clone git@github.com:[YOUR USER NAME]/basil.js.git ~/Documents/basil/bundle`
+* Install the bundling dependencies
+
+Run:  
+    
+    # cd into the bundle folder
+    # normally this is ~/Documents/basil/bundle
+    cd ~/Documents/basil/bundle
+    # install all the tools needed to bundle basil.js
+    npm install
+    # watch for changes in the ./src/ folder
+    npm run watch
+
 * Install [Sublime Text 2](http://www.sublimetext.com/)
 * Install Sublime package [sublime-jsdocs](https://github.com/spadgos/sublime-jsdocs) 
 * Install Sublime package [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter) 
@@ -51,4 +68,20 @@ commit your changes, get the commit id e.g. 5e7ddab4f8, then add the tag with th
 * `git fetch --all`
 * `git reset --hard origin/master`
 * if stashed: `git stash pop` (to reinsert last working state)
+
+### Review your changes before committing
+
+to get a overview what you are actually commiting use:
+
+    git add -p
+
+This will give you an interactive prompt to only commit the changes you really need. Afte that run
+
+    git commit -m "your message"
+
+If you have something that you don't want to be added and you want your copy of Basil. Run this command after your commit:  
+
+    git checkout -- .
+
+It will reset everything to the latest commit.  
 
