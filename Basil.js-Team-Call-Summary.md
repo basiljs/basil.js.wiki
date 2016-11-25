@@ -10,6 +10,7 @@
 * Move the entire page to GitHub pages, site can still be reached on a custom domain
 * Create a build process for the webpage, so that changes on the GitHub Repo are automatically reflected on the web page
 * Fabian will find a way to set up the page and build the docs
+* Give the gallery some love, new projects should be added (there will probably be some projects to present from Timo's class)
 
 ##Docs
 * Docs need updating, at the moment they are really outdated and have lots of errors, typos and inconsistencies
