@@ -15,6 +15,7 @@
 ##Docs
 * Docs need updating, at the moment they are really outdated and have lots of errors, typos and inconsistencies
 * Reference page should be reworked so that every function has a subpage with images and with example snippets of the various ways to use the specific functions, much like the [p5.js reference](https://p5js.org/reference/) is structured
+* The docs and code of these subpages should *not* be completely in the source code of basil, we will have a look at p5.js to see, how they solved it.
 
 ##Bundle
 * Remove example scripts from download bundle and offer them as a separate, easy-to-find download
