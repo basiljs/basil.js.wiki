@@ -46,8 +46,8 @@
 * After implementing this basic function we could try to make this more sophisticated, reaching properties on sub-levels however will most likely not be feasible, as there might be several sub-level properties of the same name and other scripts doing recursive property collecting show that performance is really bad
 
 ##b.transform(), b.imageTransform(), b.graphics(), b.inspect()
-* Add a `b.transform()` function that allows matrix independent transformations of page Items via convenient fake properties (width, x, y, rotation etc.) to replace the current `b.itemXXX()` functions
-* This function will work analog to `b.typo()` and `b.transform()` and can set single properties as string or several properties at once via a property name/value pair object
+* Add a `b.transform()` function that allows matrix independent transformations of page items via convenient fake properties (width, x, y, rotation etc.) to replace the current `b.itemXXX()` functions
+* This function will work analog to `b.typo()` and `b.property()` and can set single properties as string or several properties at once via a property name/value pair object
 * Remove `b.imageTransform()` and instead treat graphics as a true child of their frames. For graphic only operations a `b.graphics(container, cb)` will be added that works analog to `b.words()`, `b.paragraphs()` etc.
 
 ##b.inspect()
