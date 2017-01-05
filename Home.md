@@ -19,7 +19,7 @@ Run:
     npm run watch
 
 * Install [Sublime Text](http://www.sublimetext.com/)
-* Install Sublime package [sublime-jsdocs](https://github.com/spadgos/sublime-jsdocs) 
+* Install Sublime package [sublime-jsdocs](https://github.com/spadgos/sublime-jsdocs) ("DocBlockr")
 * Install Sublime package [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter) 
 * Install the Indesign Build Script in Sublime Text. Copy the folder `Basiljs` (`bundle/extras/Sublime Text/Basiljs`) to your Sublime Text 2 `Packages` directory e.g. OS X: `~/Library/Application Support/Sublime Text 2/Packages/Basiljs`
 * In Sublime go to Project -> Open Project... and select basil.sublime-project
