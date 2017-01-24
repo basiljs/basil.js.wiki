@@ -76,7 +76,10 @@ to get a overview what you are actually commiting use:
 
     git add -p
 
-This will give you an interactive prompt to only commit the changes you really need. Afte that run
+This will give you an interactive prompt to only commit the changes you really need. You can also just patch one file in the interactive prompt by running:  
+
+    git add path/to/FILE.EXT -p
+After that run
 
     git commit -m "your message"
 
