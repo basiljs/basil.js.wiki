@@ -44,6 +44,14 @@ Furthermore these structures turned out to be best practice in the basil.js sour
 
 or even better use our type util functions: isString(), isNumber(), isText() etc.
 
+
+##Checklist for creating a Pull Request
+
+- [ ] Create your PR against the `develop` branch. The `master` branch is used for releases only.
+- [ ] If you change any files in `src/includes`, make sure to bundle a new basil.js file before committing by running `npm run watch`.
+- [ ] If you add or fix a feature, add it to `changelog.txt`
+- [ ] If possible, add tests for new features or features with missing tests.
+
 ##API Documentation
 basil.js uses [YUIDoc](http://yui.github.com/yuidoc/) to document public API functionality.
 Installation and usage:
