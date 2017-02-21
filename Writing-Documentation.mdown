@@ -109,7 +109,7 @@ function foo(bar, baz, boom, peng, pow, col, whut){
 }
 ```
 
-If the function has parameters you should add them with the `@param {Type}` tag. After the tag follows the type. Use standard JS types or InDesign classes as type. You can have multiple types by seperating them with a `|`. The first word after the type is the variable name. Never forget it. Then follows the variable description. Start it with a capitalcase word and end it with a period. You also can have HTML tags in there.  
+If the function has parameters you should add them with the `@param` tag. After the tag follows the type `{Type}` of the variable. Use standard JS types or InDesign classes as type. You can have multiple types by seperating them with a `|`. The first word after the type is the variable name. Never forget it. Then follows the variable description. Start it with a capitalcase word and end it with a period. You also can have HTML tags in there. Of course the parameters should be in the right order.  
 
 ### Function Return Values
 
