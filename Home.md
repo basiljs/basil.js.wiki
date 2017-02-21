@@ -18,9 +18,10 @@ Run:
     # watch for changes in the ./src/ folder
     npm run watch
 
-* Install [Sublime Text 2](http://www.sublimetext.com/)
-* Install Sublime package [sublime-jsdocs](https://github.com/spadgos/sublime-jsdocs) 
+* Install [Sublime Text](http://www.sublimetext.com/)
+* Install Sublime package [sublime-jsdocs](https://github.com/spadgos/sublime-jsdocs) "DocBlockr"
 * Install Sublime package [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter) 
+* Install Sublime package [SublimeLinter-eslint](https://github.com/roadhump/SublimeLinter-eslint)  
 * Install the Indesign Build Script in Sublime Text. Copy the folder `Basiljs` (`bundle/extras/Sublime Text/Basiljs`) to your Sublime Text 2 `Packages` directory e.g. OS X: `~/Library/Application Support/Sublime Text 2/Packages/Basiljs`
 * In Sublime go to Project -> Open Project... and select basil.sublime-project
 
@@ -42,6 +43,14 @@ Furthermore these structures turned out to be best practice in the basil.js sour
 * var instanceof Function
 
 or even better use our type util functions: isString(), isNumber(), isText() etc.
+
+
+##Checklist for creating a Pull Request
+
+- [ ] Create your PR against the `develop` branch. The `master` branch is used for releases only.
+- [ ] If you change any files in `src/includes`, make sure to bundle a new basil.js file before committing by running `npm run watch`.
+- [ ] If you add or fix a feature, add it to `changelog.txt`
+- [ ] If possible, add tests for new features or features with missing tests.
 
 ##API Documentation
 basil.js uses [YUIDoc](http://yui.github.com/yuidoc/) to document public API functionality.
@@ -75,7 +84,10 @@ to get a overview what you are actually commiting use:
 
     git add -p
 
-This will give you an interactive prompt to only commit the changes you really need. Afte that run
+This will give you an interactive prompt to only commit the changes you really need. You can also just patch one file in the interactive prompt by running:  
+
+    git add path/to/FILE.EXT -p
+After that run
 
     git commit -m "your message"
 
