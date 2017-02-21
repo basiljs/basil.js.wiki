@@ -101,15 +101,15 @@ See the [Descriptions](#descriptions) section for further infos.
  * @param  {String} baz  A String that is baz.
  * @param  {Boolean} boom A Boolean that goes boom.
  * @param  {Array} peng An Array of pengs.
- * @param  {Object} pow  A pow object for storing things.
- * @param  {Stories} col A Collection of Story objects.   
+ * @param  {Object} [pow]  A optional pow object for storing things.
+ * @param  {Stories} [col] A optional <code>Collection</code> of <code>Story</code> objects.   
  * @param  {Document|Page|Story} whut Some <em>different</em> things. 
  */
 function foo(bar, baz, boom, peng, pow, col, whut){
 }
 ```
 
-If the function has parameters you should add them with the `@param` tag. After the tag follows the type `{Type}` of the variable. Use standard JS types or InDesign classes as type. You can have multiple types by seperating them with a `|`. The first word after the type is the variable name. Never forget it. Then follows the variable description. Start it with a capitalcase word and end it with a period. You also can have HTML tags in there. Of course the parameters should be in the right order.  
+If the function has parameters you should add them with the `@param` tag. After the tag follows the type `{Type}` of the variable. Use standard JS types or InDesign classes as type. You can have multiple types by seperating them with a `|`. The first word after the type is the variable name. Never forget it. If you set the name in `[]` it indicates that this parameter is optional. Then follows the variable description. Start it with a capitalcase word and end it with a period. You also can have HTML tags in there. Of course the parameters should be in the right order.  
 
 ### Function Return Values
 
