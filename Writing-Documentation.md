@@ -176,7 +176,7 @@ function foo (){
  * @example <caption>This is another example.</caption>
  * var val = mult(5, 10);
  * val *= 2;
- * @return {Number}   A multiplied number
+ * @return {Number} A multiplied number.
  */
 function nult (a, b) {
   return a * b;
@@ -194,7 +194,7 @@ function nult (a, b) {
  * @param  {String|Number} [c] and so on
  * @param  {String|Number} [d] 
  * @param  {String|Number} [e] 
- * @return {Color} found or new color
+ * @return {Color} Found or new color.
  */
 pub.color = function() { ... };
 ```
