@@ -183,22 +183,6 @@ function nult (a, b) {
 }
 ```
 
-```js
-/**
- * Creates a new RGB or CMYK color and adds the new color to the document, or gets a color by name from the document. The default color mode is RGB.
- *
- * @cat Color
- * @method color
- * @param  {String|Number} [a] Get color by name if you add a string or create grey colr by number.  
- * @param  {String|Number} [b] Depends on primary argument. If a is a Number and b is a String it is the name of the created color. If it is also a Number it is the intensity of Key added to a color.  
- * @param  {String|Number} [c] and so on
- * @param  {String|Number} [d] 
- * @param  {String|Number} [e] 
- * @return {Color} Found or new color.
- */
-pub.color = function() { ... };
-```
-
 You also can add example code using the `@example` tag. If you want an additional for the example add it in the first line using the `<caption>` HTML Tag. All Lines until the next tag will be parsed as part of the example code. New line characters will be inserted as `\n`.  
 
 ## Constants
