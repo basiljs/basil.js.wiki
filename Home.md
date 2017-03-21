@@ -31,13 +31,13 @@ basil.js uses "[Code Conventions for the JavaScript Programming Language](http:/
 
 Furthermore these structures turned out to be best practice in the basil.js source file:
 
-###checking primitives
+### Checking Primitives
 * typeof var === 'undefined'
 * typeof var === 'number'
 * typeof var === 'string'
 * typeof var === 'boolean'
 
-###for complex objects
+### For Complex Objects
 * var instanceof PageItem
 * var instanceof TextFrame
 * var instanceof Function
@@ -45,34 +45,34 @@ Furthermore these structures turned out to be best practice in the basil.js sour
 or even better use our type util functions: isString(), isNumber(), isText() etc.
 
 
-##Checklist for creating a Pull Request
+## Checklist for creating a Pull Request
 
 - [ ] Create your PR against the `develop` branch. The `master` branch is used for releases only.
 - [ ] If you change any files in `src/includes`, make sure to bundle a new basil.js file before committing by running `npm run watch`.
 - [ ] If you add or fix a feature, add it to `changelog.txt`
 - [ ] If possible, add tests for new features or features with missing tests.
 
-##API Documentation
+## API Documentation
 basil.js uses [YUIDoc](http://yui.github.com/yuidoc/) to document public API functionality.
 Installation and usage:
 * Download and install [Node.js](http://nodejs.org/#download)
 * Open up a terminal window and run "npm -g install yuidocjs"
 * To generate the documetation in doc/api open up a terminal window and simply run "yuidoc ." in the basil.js project directory
 
-##Utf-8 Bom Commits Issues
+## Utf-8 Bom Commits Issues
 don't create new files in extendscript! for some reason extendscript adds (sometimes) an utf-8 bom flag to files, which causes problems in github. if you have such a file you can "repair" it with the following terminal commands:
 `vim file.jsx`
 `:set nobomb`
 `:wq`
 
-##Git Snippets
-###how to create a tag
+## Git Snippets
+### How to create a tag
 commit your changes, get the commit id e.g. 5e7ddab4f8, then add the tag with the following commands:
 * create the tag `git tag -a "0.21_private_beta_end_of_world" -m "private beta release" 76497cd600` 
 * check the tag `git log --oneline --decorate --graph` 
 * commit the tag to the repo `git push --tags` 
 
-###Hard reset to origin/master
+### Hard reset to origin/master
 * if working directory not clean: `git stash`
 * `git fetch --all`
 * `git reset --hard origin/master`
