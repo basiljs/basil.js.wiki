@@ -44,11 +44,44 @@ Furthermore these structures turned out to be best practice in the basil.js sour
 
 or even better use our type util functions: isString(), isNumber(), isText() etc.
 
+## Adding new features/branches 
+
+To add a new feature on a new branch (from the command line) you should use the following commands.  
+
+```bash
+# get the latest changes
+git pull origin develop
+# create a new branch
+git branch my-new-feature
+# change into that branch
+git checkout my-new-feature
+# edit the hell out of it.
+# …
+# …
+# some time later
+# if there is a new file add it to the index
+git add my-file.js test/aweseome-feature-tests.js
+# commit only the changed file
+git commit my-file.js -m "added awesome feature"
+# also commit the changelog
+git commit changelog.txt -m "added infos to changelog"
+# don't forget to commit the bundled basil.js file as well
+git commit basil.js -m "bundled basil.js"
+# if you added a test you also need to commit them
+git commit test/aweseome-feature-tests.js test/all-test.js -m "added awesome tests" 
+# you could commit all these files together, but it is easier to review 
+# if you make a commit for each file
+# push it to the remote
+git push origin my-new-feature
+# go back to the develop branch
+git checkout develop
+# wait for a review of other collaborators
+```
 
 ## Checklist for creating a Pull Request
 
 - [ ] Create your PR against the `develop` branch. The `master` branch is used for releases only.
-- [ ] If you change any files in `src/includes`, make sure to bundle a new basil.js file before committing by running `npm run watch`.
+- [ ] If you change any files in `src/includes`, make sure to bundle a new basil.js file before committing by running `npm run watch` or `npm run bundle`.
 - [ ] If you add or fix a feature, add it to `changelog.txt`
 - [ ] If possible, add tests for new features or features with missing tests.
 
