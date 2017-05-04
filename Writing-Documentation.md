@@ -13,6 +13,7 @@ We use the marvelous [documentation.js](http://documentation.js.org/) to generat
 - [Functions](#functions)
   - [Function Description](#function-description)
   - [Function Parameters](#function-parameters)
+  - [Function Paramters Objects](#function-paramters-objects)
   - [Function Return Values](#function-return-values)
   - [Example Code](#example-code)
 - [Constants](#constants)
@@ -110,6 +111,23 @@ function foo(bar, baz, boom, peng, pow, col, whut){
 ```
 
 If the function has parameters you should add them with the `@param` tag. After the tag follows the type `{Type}` of the variable. Use standard JS types or InDesign classes as type. You can have multiple types by seperating them with a `|`. The first word after the type is the variable name. Never forget it. If you set the name in `[]` it indicates that this parameter is optional. Then follows the variable description. Start it with a capitalcase word and end it with a period. You also can have HTML tags in there. Of course the parameters should be in the right order.  
+
+### Function Paramters Objects  
+
+```js
+/**
+ * My fancy object paramter.
+ * @param {Object} settings - The description of the object.
+ * @param {string} settings.name - The description of the objects properties.
+ * @param {string} settings.andwhatnot - and even more description.
+ */
+
+function foo(settings){
+}
+```
+
+If you need to document properties of objects, like in the example above, you can display them with the `.` operator. Each key in the object becomes a additional `@param` section.  
+
 
 ### Function Return Values
 
