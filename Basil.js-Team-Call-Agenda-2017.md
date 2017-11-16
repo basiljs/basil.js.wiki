@@ -6,10 +6,12 @@ basil.js Team Call Agenda 2017
 
 ### Development
   - Speeding up reviews and decision making
+  - alternative communication channels (Slack?)
 
 ### Targets for basil.js 2.0
   - time frame
   - necessary features
+  - nice to have features
   - status of the b-less idea
   - `function draw()`, `function setup()`, `b.go()`
 
