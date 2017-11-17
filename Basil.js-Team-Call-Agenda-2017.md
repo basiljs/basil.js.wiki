@@ -9,7 +9,7 @@ basil.js Team Call Agenda 2017
   - alternative communication channels (Slack?)
 
 ### Targets for basil.js 2.0
-  - time frame
+  - time frame and "final hard release date" for v2.0
   - necessary features
   - nice to have features
   - status of the b-less idea
