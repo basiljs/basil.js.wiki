@@ -43,7 +43,7 @@ __!Dont forget a period at the end of your sentences.__
 
 The first Strings until the end or the first tag will be used as description for your function or variable.  
 
-If you want to use HTML for highlighting something in your description or to add a link use the `@description` or `@desc` tags. This also allows to place your description anywhere in the comment block
+If you want to use HTML for highlighting something in your description or to add a link you need to use the `@description` or `@desc` tags. This also allows to place your description anywhere in the comment block.
 
 ```js
 /**
