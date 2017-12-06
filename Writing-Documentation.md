@@ -29,7 +29,7 @@ To easily write code you should use Sublime Text and the package [DocBlockr](htt
 Then you can walk through all the needed fields by pressing `TAB` and filling out the infos. Easy like stealing candy from a toddler.  
 
 
-The first paragraph/sentence will be parsed as the description for the function/variable. If you want to write even more infos, add links or make something stand out, you can add HTML tags.  
+The first paragraph/sentence will be parsed as the description for the function/variable. If you want to write even more infos, add links or make something stand out, you can add HTML tags. To do this you need to use the `@description` tag though, or your sentence will get cut of at the first tag.    
 
 __!Dont forget a period at the end of your sentences.__
 
