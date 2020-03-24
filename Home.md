@@ -86,11 +86,10 @@ git checkout develop
 - [ ] If possible, add tests for new features or features with missing tests.
 
 ## API Documentation
-basil.js uses [YUIDoc](http://yui.github.com/yuidoc/) to document public API functionality.
-Installation and usage:
-* Download and install [Node.js](http://nodejs.org/#download)
-* Open up a terminal window and run "npm -g install yuidocjs"
-* To generate the documetation in doc/api open up a terminal window and simply run "yuidoc ." in the basil.js project directory
+
+basil.js uses [Documentation.js](http://documentation.js.org/) with [JSDoc](https://jsdoc.app/) to document public API functionality.
+
+Please see the documentation of the [github.com/basiljs/basiljs.github.io](https://github.com/basiljs/basiljs.github.io) on how to build the docs.
 
 ## Utf-8 Bom Commits Issues
 don't create new files in extendscript! for some reason extendscript adds (sometimes) an utf-8 bom flag to files, which causes problems in github. if you have such a file you can "repair" it with the following terminal commands:
