@@ -14,7 +14,7 @@ Run:
     # normally this is ~/Documents/basil/bundle
     cd ~/Documents/basil/bundle
     # install all the tools needed to bundle basil.js
-    npm install
+    npm ci
     # watch for changes in the ./src/ folder
     npm run watch
 
